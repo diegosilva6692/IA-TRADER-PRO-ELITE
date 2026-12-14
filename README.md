@@ -74,6 +74,4 @@ def sinal():
 
         "modo": "SIMULADO"
 
-    }
-
-P
+    } p
